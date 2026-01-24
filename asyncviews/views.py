@@ -1,4 +1,4 @@
-#---------CODIGO DE VIEW SIMPLES--------------
+#-------------CODIGO DE VIEW SIMPLES--------------
 #PERMITE USAR O TIMESLEEP
 import time
 # #PERMITE USAR O DJANGO PARA RETORNAR DADOS JSON
