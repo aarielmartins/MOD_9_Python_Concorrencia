@@ -1,19 +1,6 @@
-#---------CODIGO DE VIEW SIMPLES--------------
+#-------------CODIGO DE VIEW SIMPLES--------------
 #PERMITE USAR O TIMESLEEP
 import time
-# #PERMITE USAR O DJANGO PARA RETORNAR DADOS JSON
-# from django.http import JsonResponse
-
-# #CRIA A VIEW CHAMADA API QUE VAI RECEBER DADOS REQUEST (GET, POST, ETC)
-# def api(request):
-#     time.sleep(1)
-#     #CRIA UM DICIONARIO PYTHON QUE SERA CONVERTIDO PARA JSON
-#     payload = {"message": "Hello from Crowdbotics!"}
-
-#     #VERIFICA SE EXISTE UM TASK_ID, CASO EXISTA ADICIONA AO DICIONARIO
-#     if "task_id" in request.GET:
-#         payload["task_id"] = request.GET["task_id"]
-#     return JsonResponse(payload)
 
 #---------CODIGO DE VIEW ASSINCRONA--------------
 #BIBLIOTECA DE VIEW ASSINCRONA
